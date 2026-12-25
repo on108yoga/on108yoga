@@ -19,7 +19,7 @@ const fixedHolidays = [
 const variableHolidays = [
     "2026-11-19", // 2026 추석 연휴 첫날
    // "2026-12-24", // 2026 추석 당일
-    "2026-12-30"  // 2026 추석 연휴 마지막날
+    //"2026-12-30"  // 2026 추석 연휴 마지막날
 ];
 
 const weekCalendar = document.getElementById("weekCalendar");
